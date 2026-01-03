@@ -1,0 +1,13 @@
+{
+  "canon_version": "1.0",
+  "description": "{ \"project\": { \"name\": \"moto market\", \"type\": \"web_app\", \"framework\": \"nextjs\", \"language\": \"typescript\" }, \"description\": \"full-featured motorcycle parts e-commerce platform inspired by shopee and lazada with amazon-style ui.\", \"features\": [\"authentication\", \"database\", \"api\", \"shopping_cart\", \"payment_integration\", \"product_search\", \"seller_dashboard\", \"admin_panel\", \"reviews\"], \"pages\": [\"home\", \"shop\", \"product details\", \"cart\", \"checkout\", \"user account\", \"seller dashboard\", \"admin panel\", \"support\"], \"styling\": { \"framework\": \"tailwind\", \"color_scheme\": \"orange-black\" }, \"requirements\": { \"seo\": true, \"analytics\": true, \"performance\": \"high\" } }",
+  "project": {
+    "framework": "nextjs",
+    "language": "typescript",
+    "name": "moto market 20260104a",
+    "type": "web_app"
+  },
+  "styling": {
+    "framework": "tailwind"
+  }
+}
